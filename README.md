@@ -1,0 +1,1 @@
+# PoolCalc MX - Privacy Policy
